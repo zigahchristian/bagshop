@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Classic Leather Tote",
+    "description": "Spacious leather tote perfect for daily use.",
+    "price": 89.99,
+    "size": "40x30x15 cm",
+    "color": "Brown",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Urban Explorer Backpack",
+    "description": "Durable canvas backpack with multiple compartments.",
+    "price": 69.99,
+    "size": "45x35x20 cm",
+    "color": "Gray",
+    "image": "https://cdn.pixabay.com/photo/2016/11/29/03/51/backpack-1868045_960_720.jpg"
+  },
+  {
+    "name": "Mini Crossbody Bag",
+    "description": "Compact crossbody bag for essentials.",
+    "price": 39.99,
+    "size": "20x15x7 cm",
+    "color": "Black",
+    "image": "https://cdn.pixabay.com/photo/2015/09/18/18/18/handbag-942089_960_720.jpg"
+  },
+  {
+    "name": "Elegant Clutch",
+    "description": "Evening clutch with sleek design.",
+    "price": 29.99,
+    "size": "25x10x5 cm",
+    "color": "Gold",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Weekend Duffel Bag",
+    "description": "Spacious and stylish duffel for short trips.",
+    "price": 99.99,
+    "size": "55x30x25 cm",
+    "color": "Navy Blue",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Laptop Messenger Bag",
+    "description": "Functional messenger bag for 15” laptops.",
+    "price": 74.99,
+    "size": "40x28x10 cm",
+    "color": "Brown",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Boho Fringe Bag",
+    "description": "Trendy bohemian style with fringe details.",
+    "price": 49.99,
+    "size": "30x25x10 cm",
+    "color": "Tan",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Sporty Gym Bag",
+    "description": "Lightweight gym bag with wet/dry compartment.",
+    "price": 59.99,
+    "size": "50x25x25 cm",
+    "color": "Red",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Travel Organizer Bag",
+    "description": "Compact travel organizer for toiletries and essentials.",
+    "price": 24.99,
+    "size": "25x18x8 cm",
+    "color": "Black",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Canvas Beach Bag",
+    "description": "Large beach tote made from water-resistant canvas.",
+    "price": 44.99,
+    "size": "45x35x18 cm",
+    "color": "Blue",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Quilted Shoulder Bag",
+    "description": "Stylish quilted design with gold accents.",
+    "price": 54.99,
+    "size": "28x22x12 cm",
+    "color": "Black",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Convertible Backpack Purse",
+    "description": "Switch easily between purse and backpack.",
+    "price": 64.99,
+    "size": "30x26x12 cm",
+    "color": "Pink",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Transparent Tote Bag",
+    "description": "Clear tote for stadium and concert requirements.",
+    "price": 19.99,
+    "size": "35x30x10 cm",
+    "color": "Clear",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Kids Animal Backpack",
+    "description": "Fun animal-themed backpack for toddlers.",
+    "price": 34.99,
+    "size": "25x20x10 cm",
+    "color": "Multicolor",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Slim Waist Pack",
+    "description": "Minimalist waist pack for running or travel.",
+    "price": 22.99,
+    "size": "30x12x5 cm",
+    "color": "Black",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Hardshell Trolley Bag",
+    "description": "Compact hardshell suitcase with 360° wheels.",
+    "price": 129.99,
+    "size": "55x35x23 cm",
+    "color": "Silver",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Eco-Friendly Jute Bag",
+    "description": "Reusable jute bag for shopping and daily use.",
+    "price": 14.99,
+    "size": "40x35x15 cm",
+    "color": "Natural",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Designer Handbag",
+    "description": "Luxury designer handbag with fine leather finish.",
+    "price": 199.99,
+    "size": "35x28x14 cm",
+    "color": "Black",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Roll-Top Backpack",
+    "description": "Modern roll-top design with water-resistant fabric.",
+    "price": 84.99,
+    "size": "48x30x15 cm",
+    "color": "Olive Green",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  },
+  {
+    "name": "Vintage Satchel Bag",
+    "description": "Classic satchel style with brass hardware.",
+    "price": 59.99,
+    "size": "32x25x10 cm",
+    "color": "Brown",
+    "image": "https://cdn.pixabay.com/photo/2017/08/30/01/53/bag-2690265_960_720.jpg"
+  }
+]
+
